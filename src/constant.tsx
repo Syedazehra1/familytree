@@ -1584,7 +1584,7 @@ export const SAMPLE_FAMILY: FamilyTree =
       id: "mazhar-abbas",
       displayName: "Mazhar Abbas",
       gender: "M",
-      lifeStatus: "alive",
+      lifeStatus: "deceased",
       parentIds: ["mazahir-hussain", "kishwar-sultana"],
       address: "Karachi, Pakistan",
       spouseIds: ["shabana"],
